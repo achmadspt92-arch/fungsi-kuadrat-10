@@ -1,0 +1,6 @@
+{
+  "name": "KuadratKu",
+  "description": "Aplikasi pembelajaran matematika kelas 10 SMA tentang Fungsi Kuadrat dengan maskot animasi, grafik fungsi dinamis, latihan soal interaktif dengan skor, soal HOTS, dan refleksi pembelajaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
